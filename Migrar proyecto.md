@@ -124,7 +124,7 @@ Esto sincronizará el repositorio de git en remoto con sus archivos locales, pue
 
 Ahora, el alumno deberá reemplazar las carpetas *port* y *common* por las que está utilizando en su proyecto, simplemente deberá copiar las carpetas originales y pegarlas en el nuevo proyecto, reemplazando los archivos originales. **Se recomienda haber realizado previamente una copia de seguridad**.
 
-Además, el alumno deberá borrar el archivo situado en *port/stm32f4/syscalls.c* y cambiar el archivo situado en *port/stm32f4/port_system.c* por uno proporcionado por el profesor.
+Además, el alumno deberá borrar el archivo situado en *port/stm32f4/syscalls.c*, cambiar los archivos situados en *port/stm32f4/src&port_system.c* y *port/stm32f4/include/port_system.h* por los que se porporcionan en la carpeta *migration*.
 
 ## 5. Configurar emulación mediante QEMU (Opcional):
 
