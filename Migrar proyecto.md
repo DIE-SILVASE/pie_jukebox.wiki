@@ -4,14 +4,14 @@ Esta guia se ha preparado para todos los alumnos de SDGII que quieran realizar l
 
 ## 1. Requisitos previos
 
-Antes de esta guía, el alumno debe tener ya lo siguiente configurado:
+Antes de esta guía, el alumno deberá tener lo siguiente configurado:
 
 * Tener instalado el entorno de SDGII (MatrixMCU, arm-none-eabi...)
-* Tener una cuenta en [Github](https://github.com).
+* Tener una cuenta en [Github](https://github.com)
 
 ## 2. Configuración en GitHub:
 
-El alumno realizará todos los pasos necesarios para realizar la migración
+La configuración de GitHub servirá para disponer tanto de control de versiones como de las herramientas de integración continua.
 
 ### 2.1 Enlazar GitHub con cuenta UPM
 
@@ -23,7 +23,7 @@ Si el usuario no tiene la sesión iniciada en GitHub, se le solicitará ahora. E
 
 ![Imagen con el cuadro de texto llamadp "Add email address"](img/add_mail.png)
 
-Ahora hay que configurar ese correo como público, para lo que se desplazará hasta la pestaña *Public profile* o el siguiente enlace:
+Ahora hay que configurar el correo corporativo como público, para lo que se desplazará hasta la pestaña *Public profile* o el siguiente enlace:
 
 > https://github.com/settings/profile
 
@@ -35,19 +35,19 @@ Ahora el alumno  deberá configurar las claves SSH, lo que le permitirá realiza
 
 #### 2.2.1 Usuarios de Windows:
 
-Los usuarios de Windows, deberan abrir Git Bash (Debería haberse instalado junto a Git) se abrirá un terminal parecido al siguiente:
+Los usuarios de Windows, deberan abrir Git Bash (Debería haberse instalado junto a Git). Al ejecutarlo, se abrirá un terminal parecido al siguiente:
 
 ![Terminal de Git Bash](img/git_bash.png)
 
-Una vez realizado esto, podemos pasar al punto [2.2.3](#223-configuración-de-identidad-en-git) y realizar el resto de pasos en este terminal
+Una vez realizado esto, podemos pasar al punto [2.2.3](#223-configuración-de-identidad-en-git) y realizar el resto de pasos en este terminal.
 
 #### 2.2.2 Usuarios de Linux:
 
-Los usuarios de linux deben realizar los siguientes pasos en una terminal
+Los usuarios de linux deben realizar los siguientes pasos en una terminal de linux.
 
 #### 2.2.3 Configuración de identidad en git
 
-Para configurar la identidad, los alumnos deberán escribir los siguientes comandos, Cambiando *&lt;Nombre y apellidos&gt;* y *&lt;Correo electrónico&gt;* por los datos del alumno (Recordando que la cuenta de correo deberá ser la de la UPM *@alumnos.upm.es*)
+Para configurar la identidad, los alumnos deberán escribir los siguientes comandos, Cambiando *&lt;Nombre y apellidos&gt;* y *&lt;Correo electrónico&gt;* por los datos del alumno (Recordando que la cuenta de correo deberá ser la de la UPM *@alumnos.upm.es*).
 
 ```
 git config --global user.name "<Nombre y apellidos>"
@@ -90,11 +90,11 @@ Que abre la siguiente página:
 
 ## 3. Configuración de GitHub classroom:
 
-Una vez que haya acabado con los pasos anteriores, su profesor deberá enviarle un correo con el enlace de invitación a GitHub Classroom (Llegará a la cuenta de correo que haya establecido como principal en los ajustes de GitHub)
+Una vez que haya acabado con los pasos anteriores, su profesor deberá enviarle un correo con el enlace de invitación a GitHub Classroom (Llegará a la cuenta de correo que haya establecido como principal en los ajustes de GitHub).
 
 ## 4. Configuración de los archivos y migración de MatrixMCU:
 
-**Es muy importante que los siguientes pasos se desarrollen en una carpeta distinta a la que alberga la carpeta MatrixMCU usada en SDGII, además se recomienda hacer una copia de seguridad antes de seguir**
+**Es muy importante que los siguientes pasos se desarrollen en una carpeta distinta a la que alberga la carpeta MatrixMCU usada en SDGII, además se recomienda hacer una copia de seguridad antes de seguir**.
 
 Una vez que haya recibido el correo de la tarea y pueda acceder a la página de GitHub del repositorio, va a comenzar la migración al nuevo entorno de desarrollo. El primer paso es clonar el nuevo repositorio de MatrixMCU. Abra un terminal (Power Shell en windows) diríjase a la carpeta donde quiere almacenarlo (Se creará una carpeta llamada MatrixMCU dentro con todos los archivos) y escriba el siguente comando:
 
