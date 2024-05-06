@@ -99,7 +99,7 @@ Una vez que haya acabado con los pasos anteriores, su profesor deberá enviarle 
 Una vez que haya recibido el correo de la tarea y pueda acceder a la página de GitHub del repositorio, va a comenzar la migración al nuevo entorno de desarrollo. El primer paso es clonar el nuevo repositorio de MatrixMCU. Abra un terminal (Power Shell en windows) diríjase a la carpeta donde quiere almacenarlo (Se creará una carpeta llamada MatrixMCU dentro con todos los archivos) y escriba el siguente comando:
 
 ```
-git clone --recursive --branch dev-multiplatform git@github.com:DIE-SILVASE/MatrixMCU.git
+git clone --recursive git@github.com:DIE-SILVASE/MatrixMCU.git
 ```
 
 Posteriormente deberá dirigirse mediante el terminal a la carpeta Projects dentro de MatrixMCU, puede utilizar el siguiente comando:
