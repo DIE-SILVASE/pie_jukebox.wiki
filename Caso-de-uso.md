@@ -61,7 +61,7 @@ El alumno 2, deberá crear un archivo llamado *demo.c* dentro de *common/src*, e
 
 ```
 int32_t suma(int32_t num1, int32_t num2) {
-    return num1 + num2;
+    return num1 - num2;
 }
 ```
 
