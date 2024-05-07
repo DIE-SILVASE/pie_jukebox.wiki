@@ -9,4 +9,4 @@ Vamos a trabajar con el control de versiones y la integración continua, dos **h
 
 Esta versión V1 de un hipotético proyecto de SDGII se presenta un caso de uso trabajando con control de versiones (GitHub) y tests automatizados (GitHub Actions).
 
-Vaya a la [V1 - Función suma](1.-Cap%C3%ADtulo-1.-Versi%C3%B3n-1-%E2%80%90-Funci%C3%B3n-suma.md) para comenzar. Asegúrese de haber seguido la [Guía de configuración del entorno](99.-Anexo.-Configuraci%C3%B3n-del-entorno.md) antes de comenzar.
+Vaya a la [V1 - Función suma](https://github.com/DIE-SILVASE/pie_jukebox/wiki/1.-Cap%C3%ADtulo-1.-Versi%C3%B3n-1-%E2%80%90-Funci%C3%B3n-suma) para comenzar. Asegúrese de haber seguido la [Guía de configuración del entorno](https://github.com/DIE-SILVASE/pie_jukebox/wiki/99.-Anexo.-Configuraci%C3%B3n-del-entorno) antes de comenzar.
